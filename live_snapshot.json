@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 20:47 UTC",
+  "generated_utc": "2027-01-02 01:55 UTC",
   "provisional": false,
   "asof": "2026-12-31",
   "state": "NEUTRAL",
@@ -7,8 +7,8 @@
   "call_tier": "",
   "meltup_risk": false,
   "rv_percentile": 84.1,
-  "vrp_iv_minus_hv": -5.7,
-  "iv30": 93.9,
+  "vrp_iv_minus_hv": -5.3,
+  "iv30": 94.4,
   "hv30": 99.6,
   "close": 64.1,
   "rsi14": 40.3,
@@ -16,12 +16,12 @@
   "rr25_skew": -7.9,
   "put_contract": "2027-02-05 60P",
   "put_mid": 5.45,
-  "put_iv": 97.3,
+  "put_iv": 97.6,
   "put_yield_pct": 9.08,
   "put_ann_pct": 94.7,
   "call_contract": "2027-02-19 105C",
   "call_mid": 1.01,
-  "call_iv": 94.7,
+  "call_iv": 94.9,
   "call_yield_pct": 1.58,
   "call_ann_pct": 11.8
 }
